@@ -24664,5 +24664,14 @@
     "https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw": "仍有 880 万个 NGINX 服务可能面临严重的 NGINX2Root 漏洞风险",
     "https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA": "FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析",
     "https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw": "安卓root方案APatch SELinux_hide mmap ABI漏洞分析",
-    "https://mp.weixin.qq.com/s/N3uZXv0Hu1QELbUxVeCiDQ": "一键RCE核弹级漏洞，无需前置，直接拿权限"
+    "https://mp.weixin.qq.com/s/N3uZXv0Hu1QELbUxVeCiDQ": "一键RCE核弹级漏洞，无需前置，直接拿权限",
+    "https://mp.weixin.qq.com/s/oE8Hx6EhwseGIIdiSQWvVA": "AI代理权限继承缺失导致越权操作漏洞",
+    "https://mp.weixin.qq.com/s/-ZdgBF0j_dH0V_bYuSmEjQ": "GeoServer 预认证RCE五步链深度分析（CVE-2026-120705，附PoC）",
+    "https://mp.weixin.qq.com/s/GKe2vbWx2dzZN3yfo1zlIg": "12 年前的 Linux 内核漏洞允许黑客无需密码接管服务器",
+    "https://mp.weixin.qq.com/s/s6r1KBo5Q1gItrsxqM0vGg": "漏洞复现 | 用友NC ncmsgservlet 存在反序列化RCE漏洞",
+    "https://mp.weixin.qq.com/s/pq8-WABqMLsFfS3PUktZNw": "代码审计平台之基于diff的漏洞追踪",
+    "https://mp.weixin.qq.com/s/EOegGZ0fFdLYPJOJCBJ9Ag": "「eBPF热补丁+AI Agent防护拆解：OpenAI与Cisco开源的Shirudo，不重启也能堵漏洞」",
+    "https://mp.weixin.qq.com/s/19rzCaJFAE28uCvW3zzPSg": "Cacti 1.2.31 零日曝光：4 个 HTTP 请求拿下监控服务器，PoC 已公开且无补丁",
+    "https://mp.weixin.qq.com/s/Cu4pAKOF35JJwa8usRXCyQ": "垃圾0day弱智0day没地方交？看这里！",
+    "https://mp.weixin.qq.com/s/bSNlKqeWXes3tE-13NAHWg": "Pentest Swarm AI：会自己动手验证漏洞的自主渗透测试集群"
 }
